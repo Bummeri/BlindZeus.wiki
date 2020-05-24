@@ -5,6 +5,10 @@ This is an ARMA3 mod that limits Zeus powers in such ways that they can be as br
 ### How is Zeus limited?
 The main thing is that the curator interface limits what you are able to see. Enemies are not always visible. What the troops you control can see, effects what is shown to you. Secondarily BlindZeus cannot use modules or perform actions that would give too much power.
 
+**Visibility.** Zeus cannot see enemy units by default. They become visible once spotted by the units you control. They return to invisibility if contact is lost. If you remotecontrol or use the num(Enter)-view, you have normal vision, but through the eyes of the unit. (Feature only in MP)
+
+**Limits to Zeus powers.** Blindzeus cannot copy/add new units. Much of the options in the dialogs are limited. They cannot effect health/ammo/skill values of the units for example.
+
 ### How should this be used?
 
 You can use it in multiple ways:
