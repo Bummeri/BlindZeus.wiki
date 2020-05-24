@@ -4,3 +4,18 @@ This is an ARMA3 mod that limits Zeus powers in such ways that they can be as br
 
 ### How is Zeus limited?
 The main thing is that the curator interface limits what you are able to see. Enemies are not always visible. What the troops you control can see, effects what is shown to you. Secondarily BlindZeus cannot use modules or perform actions that would give too much power.
+
+### How should this be used?
+
+You can use it in multiple ways:
+1. As is, just add the units you whish the Blindzeus to use and give him an objective
+2. Add him to a mission to control some part of the AI forces alongside or against players/other Zeuses
+3. Subjugate her to a regular gamemaster/zeus.The gamemaster can give the resources that he likes and objectives to archieve.
+4. Other uses you may come up with... Go nuts
+
+**Some notes:**
+- A single Blindzeus can comfortably control 2-4 squads with vehicles at one time
+- Two or more Blindzeuses can coordinate with each other for a larger force
+- You can have Blindzeus receive more troops as the mission progresses
+- You can limit the area of action for each Blindzeus by script commands
+- There is a module that you can use to give more units easily to Blindzeus if you are acting as the overall GameMaster
