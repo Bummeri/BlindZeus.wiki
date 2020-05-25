@@ -4,7 +4,11 @@ Commanding AI groups is like herding cats sometimes. Especially when combat star
 
 First set AI settings using AI Settings- module like so:
 
+![](https://i.imgur.com/BO2y0wG.png)
+
 Then add a waypoint for the group like so:
+
+![](https://i.imgur.com/fsAAAPy.png)
 
 Such a waypoint and AI-setting setup makes the group move towards their objective while firing from move and keeping together. This mode can also be used to force a retreat. I usually issue this WP for groups to push to enemy positions, after reaching that, they can and should go to combat mode to wait further orders.
 
