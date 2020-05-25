@@ -8,7 +8,7 @@ Then add a waypoint for the group like so:
 
 Such a waypoint and AI-setting setup makes the group move towards their objective while firing from move and keeping together. This mode can also be used to force a retreat. I usually issue this WP for groups to push to enemy positions, after reaching that, they can and should go to combat mode to wait further orders.
 
-Waypoints have Force behavior setting added to them. Ticking this makes the unit stay in the defined combat mode for the duration of the waypoint. It is like setting AUTOCOMBAT on AI to false, expect it works more reliably.
+Waypoints have Force behavior setting added to them. Ticking this makes the unit stay in the defined [behavior mode](https://community.bistudio.com/wiki/AI_Behaviour) for the duration of the waypoint. It is like setting AUTOCOMBAT on AI to false, expect it works more reliably.
 
 EnableAttack is pure cancer on AI, it should always be false. If enabled, it will make the group splitup into smaller teams. These small teams will then proceed to do their own little missions that can last for many minutes. During this time the group will not follow orders. Regardless of EnableAttack setting, the group can still go to this mode if set in a [Combat Mode that allows "Engage at Will".](https://community.bistudio.com/wiki/Combat_Modes) These modes also allows the split into smaller teams to happen. Those teams will also do their own thing and not follow orders for many minutes.
 
